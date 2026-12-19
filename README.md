@@ -10,9 +10,14 @@
 
 ## Modrinth description
 
-~~~markdown
-[![Living Lobby demo showing the lobby, adventure start, player reactions and chat](https://spectronomy.github.io/living-lobby-media/living-lobby-preview.gif)](https://spectronomy.github.io/living-lobby-media/)
+Paste these HTML video tags into the project description for two inline players. Both MP4s have no audio track.
+
+~~~html
+<video controls preload="metadata" width="720" src="https://spectronomy.github.io/living-lobby-media/living-lobby-intro.mp4?v=3"></video>
+
+<video controls preload="metadata" width="720" src="https://spectronomy.github.io/living-lobby-media/living-lobby-features.mp4?v=3"></video>
 ~~~
+
 
 ## CurseForge description
 
