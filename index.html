@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141813">
+  <title>Living Lobby Demos</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      color: #f0eee3;
+      background: #141813;
+      line-height: 1.5;
+    }
+    body { margin: 0; }
+    main {
+      max-width: 64rem;
+      margin-inline: auto;
+      padding: clamp(1.25rem, 5vw, 4rem) clamp(1rem, 5vw, 3rem);
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.25rem); letter-spacing: -.04em; margin: 0; }
+    h2 { font-size: clamp(1.2rem, 3vw, 1.55rem); margin: 0 0 .7rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: .75rem; }
+    a { color: #e6cc98; text-underline-offset: .22em; }
+    a:hover { color: #fff0c8; }
+    :focus-visible { outline: 2px solid #e6cc98; outline-offset: 4px; }
+    section { margin-top: 2.4rem; scroll-margin-top: 1rem; }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border-radius: .55rem;
+      background: #080b08;
+      outline: 1px solid #414a3b;
+    }
+    section p { margin: .6rem 0 0; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Living Lobby Demos</h1>
+    <nav aria-label="Demos">
+      <a href="#intro">Lobby and adventure start</a>
+      <a href="#features">Multiplayer reactions and chat</a>
+    </nav>
+    <section id="intro">
+      <h2>Lobby and adventure start</h2>
+      <video controls playsinline preload="metadata" width="1280" height="720"
+        aria-label="Lobby and adventure start" poster="living-lobby-intro.jpg">
+        <source src="living-lobby-intro.mp4" type="video/mp4">
+      </video>
+      <p><a href="living-lobby-intro.mp4">Open MP4 · 720p</a></p>
+    </section>
+    <section id="features">
+      <h2>Multiplayer reactions and chat</h2>
+      <video controls playsinline preload="metadata" width="1280" height="720"
+        aria-label="Multiplayer reactions and chat" poster="living-lobby-features.jpg">
+        <source src="living-lobby-features.mp4" type="video/mp4">
+      </video>
+      <p><a href="living-lobby-features.mp4">Open MP4 · 720p</a></p>
+    </section>
+  </main>
+</body>
+</html>
