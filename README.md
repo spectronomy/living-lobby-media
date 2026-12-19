@@ -19,6 +19,15 @@ Paste these HTML video tags into the project description for two inline players.
 ~~~
 
 
+### Emote wheel clip
+
+~~~html
+<video controls preload="metadata" width="1280" src="https://spectronomy.github.io/living-lobby-media/living-lobby-emote.mp4"></video>
+~~~
+
+[Emote wheel GIF](https://raw.githubusercontent.com/spectronomy/living-lobby-media/main/living-lobby-emote.gif?v=2)
+
+
 ## CurseForge description
 
 ~~~html
