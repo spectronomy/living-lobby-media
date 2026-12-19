@@ -28,6 +28,17 @@ Paste these HTML video tags into the project description for two inline players.
 [Emote wheel GIF](https://raw.githubusercontent.com/spectronomy/living-lobby-media/main/living-lobby-emote.gif?v=2)
 
 
+Both versions below use the full 1280×720 frame and are under 1 MB.
+
+~~~markdown
+![The emote wheel opens and the player selects Yes for a friend](https://raw.githubusercontent.com/spectronomy/living-lobby-media/main/living-lobby-emote.webp)
+~~~
+
+~~~html
+<video controls preload="metadata" width="1280" src="https://spectronomy.github.io/living-lobby-media/living-lobby-emote-compact.mp4"></video>
+~~~
+
+
 ## CurseForge description
 
 ~~~html
