@@ -1,6 +1,6 @@
 # Living Lobby demos
 
-[Living Lobby guide](wiki/) · [Report a Living Lobby issue](https://github.com/spectronomy/living-lobby-media/issues)
+[Report a Living Lobby issue](https://github.com/spectronomy/living-lobby-media/issues)
 
 [Watch both demos on GitHub Pages](https://spectronomy.github.io/living-lobby-media/)
 
